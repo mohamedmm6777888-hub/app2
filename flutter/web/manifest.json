@@ -1,0 +1,10 @@
+﻿{
+  "name": "南医护考",
+  "short_name": "南医护考",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#f0f5ff",
+  "theme_color": "#2563EB",
+  "description": "南京医科大学护理学院学习助手",
+  "icons": []
+}
